@@ -37,7 +37,7 @@ echo "Detected: $PRETTY_NAME"
 ### ==============================
 
 apt update
-apt install -y sudo ufw unattended-upgrades curl
+apt install -y sudo ufw unattended-upgrades curl git
 
 ### ==============================
 ### SELECT MODE
@@ -235,6 +235,7 @@ echo "Root Login: Disabled"
 echo "Password SSH: Disabled"
 echo "Firewall: Enabled"
 echo "Admin User: $NEWUSER"
+echo "Git: Installed"
 echo "Swappiness: 10"
 echo ""
 echo "Open NEW SSH session and test before closing this one."
